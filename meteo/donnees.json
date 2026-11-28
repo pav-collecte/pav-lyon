@@ -1,21 +1,9 @@
 {
  "commune": "Lyon",
  "departement": "26",
- "maj": "2026-11-28T01:01:33Z",
+ "maj": "2026-11-28T02:01:34Z",
  "source": "classeur des relevés de Lyon",
  "referentiel": [
-  {
-   "site": "LYON-346",
-   "nom": "Quai Fillon 2",
-   "lat": 45.719435,
-   "lon": 4.82399,
-   "flux": "verre",
-   "nbUnites": 1,
-   "latO": 45.719435,
-   "lonO": 4.82399
-  }
- ],
- "aVerifier": [
   {
    "site": "LYON-01",
    "nom": "Quai Paul Sédallian",
@@ -40207,7 +40195,18 @@
    "lon": 4.78279,
    "flux": "ordures_menageres",
    "nbUnites": 1
+  },
+  {
+   "site": "LYON-346",
+   "nom": "Quai Fillon 2",
+   "lat": 45.719435,
+   "lon": 4.82399,
+   "flux": "verre",
+   "nbUnites": 1,
+   "latO": 45.719435,
+   "lonO": 4.82399
   }
  ],
+ "aVerifier": [],
  "observations": []
 }
