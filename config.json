@@ -1,0 +1,37 @@
+{
+  "_": "Généré par n8n depuis l’onglet Parametres du classeur de la commune. Ne pas modifier ici : ce serait écrasé.",
+  "commune": {
+    "nom": "Lyon",
+    "departement": "69",
+    "codePostal": "69001",
+    "codeInsee": "69123",
+    "prefixeCode": "LYON",
+    "maire": "Grégory DOUCET",
+    "telephone": "04 72 10 30 30",
+    "email": "laurent.duc@mairie-albon.fr",
+    "siteMairie": "https://www.lyon.fr/",
+    "logo": "logo.png",
+    "logoDrive": "https://drive.google.com/file/d/1u8vZ_Qv9TpnV_SoMvzos6UC9bJOM6EWM/view"
+  },
+  "adresses": {
+    "application": "https://pav-collecte.github.io/pav-lyon/",
+    "meteo": "https://pav-collecte.github.io/pav-lyon/meteo/",
+    "referentiel": "meteo/donnees.json"
+  },
+  "terrain": {
+    "rayonM": 100,
+    "precisionMaxM": 30,
+    "alerteJours": 2
+  },
+  "mentions": {
+    "source": "classeur de la commune, feuilles Référentiel et Observations"
+  },
+  "depot": {
+    "endpoint": "https://n8n.srv1040760.hstgr.cloud/webhook/pav-photo"
+  },
+  "photos": {
+    "hebergeur": "google-drive",
+    "vue": "https://drive.google.com/file/d/{id}/view",
+    "vignette": "https://drive.google.com/thumbnail?id={id}&sz=w{largeur}"
+  }
+}
