@@ -1,7 +1,7 @@
 {
  "commune": "Lyon",
  "departement": "26",
- "maj": "2026-12-17T10:17:30Z",
+ "maj": "2026-12-17T10:47:31Z",
  "source": "classeur des relevés de Lyon",
  "referentiel": [
   {
@@ -25109,54 +25109,6 @@
    "nbUnites": 1
   },
   {
-   "site": "LYON-1035",
-   "nom": "Rue Waldeck Rousseau 3",
-   "lat": 45.769941,
-   "lon": 4.858413,
-   "flux": "ordures_menageres",
-   "nbUnites": 1
-  },
-  {
-   "site": "LYON-1035",
-   "nom": "Rue Waldeck Rousseau 3",
-   "lat": 45.769941,
-   "lon": 4.858413,
-   "flux": "emballages",
-   "nbUnites": 1
-  },
-  {
-   "site": "LYON-1035",
-   "nom": "Rue Waldeck Rousseau 3",
-   "lat": 45.769941,
-   "lon": 4.858413,
-   "flux": "verre",
-   "nbUnites": 1
-  },
-  {
-   "site": "LYON-1035",
-   "nom": "Rue Waldeck Rousseau 3",
-   "lat": 45.769941,
-   "lon": 4.858413,
-   "flux": "papier",
-   "nbUnites": 1
-  },
-  {
-   "site": "LYON-1035",
-   "nom": "Rue Waldeck Rousseau 3",
-   "lat": 45.769941,
-   "lon": 4.858413,
-   "flux": "carton",
-   "nbUnites": 1
-  },
-  {
-   "site": "LYON-1035",
-   "nom": "Rue Waldeck Rousseau 3",
-   "lat": 45.769941,
-   "lon": 4.858413,
-   "flux": "textile",
-   "nbUnites": 1
-  },
-  {
    "site": "LYON-1036",
    "nom": "Rue Antoine Barbier",
    "lat": 45.771515,
@@ -40133,6 +40085,26 @@
    "cause": "",
    "confiance": 0.75,
    "texte": "Signalé propre par l'agent. Une colonne à verre grise à deux ouvertures rondes est visible en entier ; rien n'est posé dessus, les ouvertures paraissent sombres et vides, et seuls quelques menus débris sont épars au pied, sans sac.",
+   "personneVisible": false,
+   "plaqueLisible": false,
+   "agent": ""
+  },
+  {
+   "uuid": "9a5fb582-58b2-4be4-850a-b32a4b884065",
+   "ts": "2026-12-17T10:32:33.160Z",
+   "site": "LYON-1035",
+   "flux": "biodechets",
+   "photo": "1HDGHNWm0Vq4fgMK8W-jPUVxbpqLQGKIC",
+   "inaccessible": false,
+   "vues": 0,
+   "dessus": 0,
+   "bloquees": 0,
+   "pleines": 0,
+   "depotSol": false,
+   "sacs": 0,
+   "cause": "",
+   "confiance": 0.3,
+   "texte": "Signalé propre par l'agent. Borne marron de biodéchets (Métropole de Lyon), flux absent des contenants attendus du site ; l'ouverture n'est pas visible dans le cadre, rien posé dessus, aucun sac au sol (quelques petits détritus épars seulement).",
    "personneVisible": false,
    "plaqueLisible": false,
    "agent": ""
