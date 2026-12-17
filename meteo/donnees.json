@@ -1,7 +1,7 @@
 {
  "commune": "Lyon",
  "departement": "26",
- "maj": "2026-11-28T02:01:34Z",
+ "maj": "2026-12-17T10:17:30Z",
  "source": "classeur des relevés de Lyon",
  "referentiel": [
   {
@@ -8209,14 +8209,6 @@
    "nom": "Biot Compost",
    "lat": 45.743486,
    "lon": 4.868796,
-   "flux": "textile",
-   "nbUnites": 1
-  },
-  {
-   "site": "LYON-589",
-   "nom": "Cours Vitton",
-   "lat": 45.770246,
-   "lon": 4.859344,
    "flux": "textile",
    "nbUnites": 1
   },
@@ -25117,102 +25109,6 @@
    "nbUnites": 1
   },
   {
-   "site": "LYON-1033",
-   "nom": "Place Jules Ferry 4",
-   "lat": 45.768518,
-   "lon": 4.859032,
-   "flux": "ordures_menageres",
-   "nbUnites": 1
-  },
-  {
-   "site": "LYON-1033",
-   "nom": "Place Jules Ferry 4",
-   "lat": 45.768518,
-   "lon": 4.859032,
-   "flux": "emballages",
-   "nbUnites": 1
-  },
-  {
-   "site": "LYON-1033",
-   "nom": "Place Jules Ferry 4",
-   "lat": 45.768518,
-   "lon": 4.859032,
-   "flux": "verre",
-   "nbUnites": 1
-  },
-  {
-   "site": "LYON-1033",
-   "nom": "Place Jules Ferry 4",
-   "lat": 45.768518,
-   "lon": 4.859032,
-   "flux": "papier",
-   "nbUnites": 1
-  },
-  {
-   "site": "LYON-1033",
-   "nom": "Place Jules Ferry 4",
-   "lat": 45.768518,
-   "lon": 4.859032,
-   "flux": "carton",
-   "nbUnites": 1
-  },
-  {
-   "site": "LYON-1033",
-   "nom": "Place Jules Ferry 4",
-   "lat": 45.768518,
-   "lon": 4.859032,
-   "flux": "textile",
-   "nbUnites": 1
-  },
-  {
-   "site": "LYON-1034",
-   "nom": "Rue Waldeck Rousseau 2",
-   "lat": 45.767789,
-   "lon": 4.858191,
-   "flux": "ordures_menageres",
-   "nbUnites": 1
-  },
-  {
-   "site": "LYON-1034",
-   "nom": "Rue Waldeck Rousseau 2",
-   "lat": 45.767789,
-   "lon": 4.858191,
-   "flux": "emballages",
-   "nbUnites": 1
-  },
-  {
-   "site": "LYON-1034",
-   "nom": "Rue Waldeck Rousseau 2",
-   "lat": 45.767789,
-   "lon": 4.858191,
-   "flux": "verre",
-   "nbUnites": 1
-  },
-  {
-   "site": "LYON-1034",
-   "nom": "Rue Waldeck Rousseau 2",
-   "lat": 45.767789,
-   "lon": 4.858191,
-   "flux": "papier",
-   "nbUnites": 1
-  },
-  {
-   "site": "LYON-1034",
-   "nom": "Rue Waldeck Rousseau 2",
-   "lat": 45.767789,
-   "lon": 4.858191,
-   "flux": "carton",
-   "nbUnites": 1
-  },
-  {
-   "site": "LYON-1034",
-   "nom": "Rue Waldeck Rousseau 2",
-   "lat": 45.767789,
-   "lon": 4.858191,
-   "flux": "textile",
-   "nbUnites": 1
-  },
-  {
    "site": "LYON-1035",
    "nom": "Rue Waldeck Rousseau 3",
    "lat": 45.769941,
@@ -27857,54 +27753,6 @@
    "nom": "Rue André Bonin",
    "lat": 45.775894,
    "lon": 4.812098,
-   "flux": "textile",
-   "nbUnites": 1
-  },
-  {
-   "site": "LYON-1091",
-   "nom": "Rue Juliette Récamier 3",
-   "lat": 45.767365,
-   "lon": 4.857791,
-   "flux": "ordures_menageres",
-   "nbUnites": 1
-  },
-  {
-   "site": "LYON-1091",
-   "nom": "Rue Juliette Récamier 3",
-   "lat": 45.767365,
-   "lon": 4.857791,
-   "flux": "emballages",
-   "nbUnites": 1
-  },
-  {
-   "site": "LYON-1091",
-   "nom": "Rue Juliette Récamier 3",
-   "lat": 45.767365,
-   "lon": 4.857791,
-   "flux": "verre",
-   "nbUnites": 1
-  },
-  {
-   "site": "LYON-1091",
-   "nom": "Rue Juliette Récamier 3",
-   "lat": 45.767365,
-   "lon": 4.857791,
-   "flux": "papier",
-   "nbUnites": 1
-  },
-  {
-   "site": "LYON-1091",
-   "nom": "Rue Juliette Récamier 3",
-   "lat": 45.767365,
-   "lon": 4.857791,
-   "flux": "carton",
-   "nbUnites": 1
-  },
-  {
-   "site": "LYON-1091",
-   "nom": "Rue Juliette Récamier 3",
-   "lat": 45.767365,
-   "lon": 4.857791,
    "flux": "textile",
    "nbUnites": 1
   },
@@ -40208,5 +40056,86 @@
   }
  ],
  "aVerifier": [],
- "observations": []
+ "observations": [
+  {
+   "uuid": "475c0c91-7d47-40eb-92fb-25c3d571b3f6",
+   "ts": "2026-12-17T10:03:29.583Z",
+   "site": "LYON-1091",
+   "flux": "biodechets",
+   "photo": "1v-fpJX2cEu2C0ul7kHZOoN2FjmDwBih4",
+   "inaccessible": false,
+   "vues": 1,
+   "dessus": 0,
+   "bloquees": 0,
+   "pleines": 0,
+   "depotSol": false,
+   "sacs": 0,
+   "cause": "",
+   "confiance": 0.4,
+   "texte": "Signalé propre par l'agent. Borne marron « déposez vos déchets alimentaires » (biodéchets), flux absent des postes attendus du site ; rien posé dessus ni sac au sol, simples traces sur le sol.",
+   "personneVisible": false,
+   "plaqueLisible": false,
+   "agent": ""
+  },
+  {
+   "uuid": "53d39819-5055-4eea-9356-82d95ebc1c93",
+   "ts": "2026-12-17T10:05:05.899Z",
+   "site": "LYON-1034",
+   "flux": "biodechets",
+   "photo": "",
+   "inaccessible": false,
+   "vues": 1,
+   "dessus": 0,
+   "bloquees": 0,
+   "pleines": 0,
+   "depotSol": false,
+   "sacs": 0,
+   "cause": "",
+   "confiance": 0.85,
+   "texte": "Signalé propre par l'agent. Une borne marron à déchets alimentaires est entièrement visible, trappe fermée. Rien n'est posé sur le couvercle ni au sol à son pied, et l'ouverture ne laisse voir aucun déchet.",
+   "personneVisible": false,
+   "plaqueLisible": true,
+   "agent": ""
+  },
+  {
+   "uuid": "c432314d-8271-4109-ae96-0d83fe46744a",
+   "ts": "2026-12-17T10:07:23.676Z",
+   "site": "LYON-1033",
+   "flux": "biodechets",
+   "photo": "1L2Y3Qa-8C0l8QvpEZIzY6byh0-Yzj70b",
+   "inaccessible": false,
+   "vues": 2,
+   "dessus": 0,
+   "bloquees": 0,
+   "pleines": 0,
+   "depotSol": false,
+   "sacs": 0,
+   "cause": "",
+   "confiance": 0.7,
+   "texte": "Signalé propre par l'agent. Deux bornes marron à biodéchets (visuel compost Métropole Grand Lyon), portes fermées, rien posé sur les toits ni au sol. Les ouvertures de dépôt ne sont pas visibles, donc l'intérieur ne peut pas être jugé.",
+   "personneVisible": false,
+   "plaqueLisible": false,
+   "agent": ""
+  },
+  {
+   "uuid": "ccb83530-f100-490a-99e9-f793aaaa8875",
+   "ts": "2026-12-17T10:11:01.598Z",
+   "site": "LYON-589",
+   "flux": "verre",
+   "photo": "1sEH24lS90ZYj_RZYvgMYmi3CYXycoALw",
+   "inaccessible": false,
+   "vues": 1,
+   "dessus": 0,
+   "bloquees": 0,
+   "pleines": 0,
+   "depotSol": false,
+   "sacs": 0,
+   "cause": "",
+   "confiance": 0.75,
+   "texte": "Signalé propre par l'agent. Une colonne à verre grise à deux ouvertures rondes est visible en entier ; rien n'est posé dessus, les ouvertures paraissent sombres et vides, et seuls quelques menus débris sont épars au pied, sans sac.",
+   "personneVisible": false,
+   "plaqueLisible": false,
+   "agent": ""
+  }
+ ]
 }
