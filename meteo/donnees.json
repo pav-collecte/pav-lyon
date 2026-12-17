@@ -1,7 +1,7 @@
 {
  "commune": "Lyon",
  "departement": "26",
- "maj": "2026-12-17T10:47:31Z",
+ "maj": "2026-12-17T19:47:46Z",
  "source": "classeur des relevés de Lyon",
  "referentiel": [
   {
@@ -40005,6 +40005,94 @@
    "nbUnites": 1,
    "latO": 45.719435,
    "lonO": 4.82399
+  },
+  {
+   "site": "LYON-1429",
+   "nom": "Duc",
+   "lat": 45.24444,
+   "lon": 4.844262,
+   "flux": "ordures_menageres",
+   "nbUnites": 2
+  },
+  {
+   "site": "LYON-1429",
+   "nom": "Duc",
+   "lat": 45.24444,
+   "lon": 4.844262,
+   "flux": "emballages",
+   "nbUnites": 1
+  },
+  {
+   "site": "LYON-1429",
+   "nom": "Duc",
+   "lat": 45.24444,
+   "lon": 4.844262,
+   "flux": "papier",
+   "nbUnites": 1
+  },
+  {
+   "site": "LYON-1429",
+   "nom": "Duc",
+   "lat": 45.24444,
+   "lon": 4.844262,
+   "flux": "textile",
+   "nbUnites": 1
+  },
+  {
+   "site": "LYON-1429",
+   "nom": "Duc",
+   "lat": 45.24444,
+   "lon": 4.844262,
+   "flux": "verre",
+   "nbUnites": 1
+  },
+  {
+   "site": "LYON-1091",
+   "nom": "Rue Juliette Récamier 3",
+   "lat": 45.767365,
+   "lon": 4.857791,
+   "flux": "verre",
+   "nbUnites": 1
+  },
+  {
+   "site": "LYON-1091",
+   "nom": "Rue Juliette Récamier 3",
+   "lat": 45.767365,
+   "lon": 4.857791,
+   "flux": "biodechets",
+   "nbUnites": 1
+  },
+  {
+   "site": "LYON-1034",
+   "nom": "Rue Waldeck Rousseau 2",
+   "lat": 45.767789,
+   "lon": 4.858191,
+   "flux": "biodechets",
+   "nbUnites": 1
+  },
+  {
+   "site": "LYON-1033",
+   "nom": "Place Jules Ferry 4",
+   "lat": 45.768518,
+   "lon": 4.859032,
+   "flux": "biodechets",
+   "nbUnites": 2
+  },
+  {
+   "site": "LYON-589",
+   "nom": "Cours Vitton",
+   "lat": 45.770246,
+   "lon": 4.859344,
+   "flux": "verre",
+   "nbUnites": 1
+  },
+  {
+   "site": "LYON-1035",
+   "nom": "Rue Waldeck Rousseau 3",
+   "lat": 45.769941,
+   "lon": 4.858413,
+   "flux": "biodechets",
+   "nbUnites": 2
   }
  ],
  "aVerifier": [],
