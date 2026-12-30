@@ -5,6 +5,9 @@
     "meteo": "https://pav-collecte.github.io/pav-lyon/meteo/",
     "referentiel": "meteo/donnees.json"
   },
+  "apparence": {
+    "couleurCadre": "#e8b000"
+  },
   "commune": {
     "codeInsee": "69123",
     "codePostal": "69001",
@@ -19,7 +22,7 @@
     "telephone": "04 72 10 30 30"
   },
   "depot": {
-    "endpoint": "https://n8n.srv1040760.hstgr.cloud/webhook/pav-photo"
+    "endpoint": "https://serveur.mairie-albon.fr/webhook/pav-photo"
   },
   "mentions": {
     "source": "classeur de la commune, feuilles Référentiel et Observations"
